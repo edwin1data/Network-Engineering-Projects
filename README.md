@@ -1,51 +1,98 @@
 # Network Engineering Projects
 
-Welcome to my networking portfolio! This repository serves as a collection and index of my hands-on projects, labs, and technical learning in network engineering.
+A collection of practical networking projects focused on enterprise network design, configuration, implementation, monitoring, and troubleshooting using Cisco Packet Tracer and other networking technologies.
 
-I am a Computer Science and Engineering graduate developing practical skills in networking, infrastructure troubleshooting, and network operations. My focus is on building and documenting lab environments that demonstrate networking concepts through configuration, verification, and troubleshooting.
+These projects demonstrate my practical understanding of networking concepts and my continuous development toward a career in Network Engineering.
+
+## About Me
+
+I am a Computer Science and Engineering graduate interested in Network Engineering, Network Administration, NOC Operations, and Cloud Networking.
+
+I have completed CCNA training and am developing practical skills through hands-on networking projects and laboratory exercises.
 
 ## Technical Skills
 
-**Networking:** VLANs, IPv4 addressing, subnetting, inter-VLAN routing, 802.1Q trunking, DHCP, and basic network troubleshooting.
-
-**Tools:** Cisco Packet Tracer, Cisco IOS CLI.
-
-**Currently Developing:** Linux networking, network monitoring and observability, and network troubleshooting.
+- **Networking:** TCP/IP, IPv4 Addressing, Subnetting, VLANs, Inter-VLAN Routing, Trunking
+- **Routing and Switching:** Static Routing, Layer 2 Switching, Layer 3 Switching, STP
+- **Network Services:** DHCP, DNS fundamentals, NAT/PAT
+- **Network Security:** Access Control Lists (ACLs), Network Segmentation, Guest Network Isolation
+- **Enterprise Networking:** Voice VLAN, IP Telephony, Network Management
+- **Tools:** Cisco Packet Tracer, GitHub
+- **Currently Learning:** Linux Administration, Network Monitoring, Zabbix, Cloud Networking
 
 ## Projects
 
 ### 1. Enterprise VLAN Segmentation and Inter-VLAN Routing Lab
 
-**Status:** Completed and connectivity tested
-**Tools:** Cisco Packet Tracer, Cisco IOS
+**Technologies:** Cisco Packet Tracer, VLANs, Router-on-a-Stick, DHCP, 802.1Q Trunking, PVST
 
-Designed and configured a simulated enterprise LAN using a Cisco 2901 router, two Cisco 3560 switches, and multiple end devices.
+Designed and implemented an enterprise-style network with multiple departments using VLAN segmentation.
 
-**Key implementations:**
+**Key Implementations:**
+- Created separate VLANs for HR and Management.
+- Configured inter-VLAN routing using Router-on-a-Stick.
+- Implemented DHCP pools for automatic IP address assignment.
+- Configured trunk links between network devices.
+- Verified VLAN connectivity and inter-VLAN communication.
+- Tested DHCP functionality and connectivity using ping.
 
-* Segmented devices into VLAN 10 (HR) and VLAN 20 (Management).
-* Configured IEEE 802.1Q trunk links.
-* Implemented router-on-a-stick inter-VLAN routing.
-* Configured DHCP pools for both VLAN subnets.
-* Verified DHCP assignment, gateway connectivity, and communication between VLANs.
+**Project Repository:**
 
-**Repository:** [View the VLAN Segmentation Lab](https://github.com/edwin1data/Enterprise-Vlan-segmentation-lab)
-
-### Upcoming Projects
-
-The following projects are planned as I continue developing my practical networking skills.
-
-* **Network Monitoring and Observability:** Monitor network devices, availability, and performance using SNMP and a monitoring platform.
-* **Linux Networking and Troubleshooting:** Practise IP configuration, routing, DNS troubleshooting, connectivity tests, and network diagnostic tools.
-* **Network Troubleshooting Lab:** Build fault scenarios involving VLANs, trunk links, addressing, DHCP, and connectivity.
-
-## Learning Goals
-
-* Develop strong networking fundamentals and practical troubleshooting skills.
-* Improve my ability to monitor and diagnose network issues.
-* Gain hands-on experience with Linux system administration and networking.
-* Progress toward network automation after strengthening my networking fundamentals.
+[Enterprise VLAN Segmentation Lab](https://github.com/edwin1data/Enterprise-Vlan-segmentation-lab)
 
 ---
 
-*This portfolio is a work in progress and will grow as I complete and document additional networking projects.*
+### 2. Enterprise Law Firm Network Design
+
+**Technologies:** Cisco Packet Tracer, VLANs, Layer 3 Switching, DHCP, ACLs, NAT/PAT, Static Routing, VoIP
+
+Designed and implemented a simulated enterprise network for a law firm with departmental segmentation, dedicated voice networking, guest Wi-Fi, and simulated ISP connectivity.
+
+**Key Implementations:**
+- Designed separate VLANs for Attorney, Paralegal, Reception, Printer, Guest Wi-Fi, Voice, and Management.
+- Configured inter-VLAN routing using a multilayer switch.
+- Implemented DHCP for client networks.
+- Configured IEEE 802.1Q trunking between switches.
+- Implemented guest network restrictions using extended ACLs.
+- Configured dedicated Voice VLAN and Cisco IP telephony services.
+- Implemented static routing between the internal network and simulated ISP.
+- Configured NAT overload (PAT) for external connectivity.
+- Deployed a simulated public web server and verified HTTP access.
+- Tested printer connectivity, VoIP communication, routing, and NAT translations.
+
+**Project Repository:**
+
+[Law Firm Network Design](https://github.com/edwin1data/Law-Firm-Network-Design)
+
+---
+
+## Upcoming Projects
+
+The following projects are planned as part of my continued practical learning:
+
+| Project | Planned Technologies | Status |
+|---|---|---|
+| Network Monitoring and Observability Lab | Zabbix, SNMP, Linux | Planned |
+| Linux Network Administration Lab | Linux, SSH, Networking Utilities | Planned |
+| Enterprise Network Troubleshooting Lab | Cisco Packet Tracer, Wireshark | Planned |
+| Network Automation Lab | Python, Ansible | Planned |
+| Cloud Networking Lab | Microsoft Azure / AWS | Planned |
+
+## Learning Objectives
+
+My objective is to develop practical skills in:
+
+- Enterprise network implementation and troubleshooting.
+- Network monitoring and incident management.
+- Linux server administration.
+- Network security and access control.
+- Network automation.
+- Cloud networking and infrastructure operations.
+
+## Contact
+
+**GitHub:** [edwin1data](https://github.com/edwin1data)
+
+---
+
+*This repository is continuously updated as I complete new networking projects and develop additional technical skills.*
